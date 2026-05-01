@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samuel Murimi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+    }
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Samuel Murimi</h1>
+  <p>Welcome to my personal website</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header><section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>Hello! I'm Samuel Murimi. I am passionate about football, coaching, and building creative ideas.</p>
+  </div>
+</section><section id="projects">
+  <div class="card">
+    <h2>My Projects</h2>
+    <ul>
+      <li>Kirogine All-Stars Football Team</li>
+      <li>Personal Coaching Strategies</li>
+      <li>Future Tech Ideas</li>
+    </ul>
+  </div>
+</section><section id="contact">
+  <div class="card">
+    <h2>Contact Me</h2>
+    <p>Email: smurimi275@gmail.com</p>
+    <button onclick="contactMe()">Say Hello</button>
+  </div>
+</section><footer>
+  <p>© 2026 Samuel Murimi</p>
+</footer><script>
+  function contactMe(0799588996) {
+    alert("Thanks for reaching out! I will get back to you soon.");
+  }
+</script></body>
+</html>
